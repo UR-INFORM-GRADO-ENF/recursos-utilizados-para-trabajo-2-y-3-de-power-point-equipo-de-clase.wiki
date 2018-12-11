@@ -1,4 +1,4 @@
-Usaremos dentro de cada uno de los grupos su wiki para las siguientes actividades:
+Usaremos dentro de cada uno de los grupos su **wiki **para las siguientes actividades:
 
 **Página 1-Home**. Una primera página para presentaros: quiénes sois los/as componentes del grupo y el nombre del tema.
 
