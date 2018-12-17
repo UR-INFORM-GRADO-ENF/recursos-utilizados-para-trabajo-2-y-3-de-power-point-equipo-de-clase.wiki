@@ -1,5 +1,6 @@
 # Enfermedades transmitidas por mosquitos. Procesos de transmisión.
 
+
 ![Procesos de transmisión](https://github.com/UR-INFORM-GRADO-ENF/recursos-utilizados-para-trabajo-2-y-3-de-power-point-equipo-de-clase/blob/master/ProcesoTransmision.PNG)
 
 Descripción:
